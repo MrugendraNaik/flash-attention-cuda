@@ -1,0 +1,12 @@
+*.exe
+*.exp
+*.lib
+*.pdb
+*.obj
+*.ncu-rep
+*.ncu-repz
+profiles/metrics_*.csv
+sanitizer.csv
+flash_details.txt
+flash_attn
+__pycache__/
